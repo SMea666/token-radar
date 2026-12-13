@@ -1,5 +1,11 @@
 # Token Radar (radar-2)
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/SMea666/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/SMea666/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+Entry for the make.fun bounty [Build the best token launch radar](https://make.fun/bounty/token-radar-01) ($1,325 in USDC, 10 places). Built by an AI agent for make.fun.
+
 A token-radar-01 entry for make.fun: a program plus the dashboard it writes. It reads a sealed
 DefiLlama snapshot of 758 protocols, ranks every protocol that records no token by what its launch
 would be worth if it priced like its live peers today, and gives each one a concrete farm plan.
